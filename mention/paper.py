@@ -146,6 +146,9 @@ def run():
     parsed = [p for p in map(events.parse, raw) if p]
     upcoming = sorted(p["start"] for p in parsed if p["start"] > now())
     print(f"open {len(raw)}, parsed {len(parsed)}, next start {upcoming[0].isoformat()[:16] if upcoming else '-'}")
+    for e in raw:  # out of scope or unparseable start: visible in the log, never silent
+        if not events.parse(e):
+            print(f"  skip: {e['title'][:80]} (kind {events.kind(e['title'])}, start {events.start_time(e)})")
     due = [p for p in parsed
            if now() < p["start"] <= now() + LEAD and any(m["id"] not in forecasted for m in p["markets"])]
     if not due:
