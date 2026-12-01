@@ -142,8 +142,12 @@ def run():
     print(f"settled {len(out)}")
 
     # Forecast events starting within LEAD.
-    due = [p for p in map(events.parse, events.fetch_events(closed=False))
-           if p and now() < p["start"] <= now() + LEAD and any(m["id"] not in forecasted for m in p["markets"])]
+    raw = events.fetch_events(closed=False)
+    parsed = [p for p in map(events.parse, raw) if p]
+    upcoming = sorted(p["start"] for p in parsed if p["start"] > now())
+    print(f"open {len(raw)}, parsed {len(parsed)}, next start {upcoming[0].isoformat()[:16] if upcoming else '-'}")
+    due = [p for p in parsed
+           if now() < p["start"] <= now() + LEAD and any(m["id"] not in forecasted for m in p["markets"])]
     if not due:
         print("no events due")
         return
