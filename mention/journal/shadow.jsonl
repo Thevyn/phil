@@ -79,3 +79,13 @@
 {"ts": "2026-12-01T21:43:06.031602+00:00", "event_id": "1437585", "market_id": "7231498", "p": 0.62, "note": "no news, blend"}
 {"ts": "2026-12-01T21:43:06.031602+00:00", "event_id": "1437585", "market_id": "7231501", "p": 0.75, "note": "no news, blend"}
 {"ts": "2026-12-01T21:43:06.031602+00:00", "event_id": "1437585", "market_id": "7231504", "p": 0.75, "note": "Braze acquired-company mention plausible; blend"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543114", "p": 0.7464, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543115", "p": 0.3997, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543116", "p": 0.3229, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543117", "p": 0.395, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543118", "p": 0.5124, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543119", "p": 0.443, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543120", "p": 0.3892, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543121", "p": 0.5384, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543122", "p": 0.4353, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543123", "p": 0.5514, "note": "research found nothing new, using blend_p"}
