@@ -89,3 +89,15 @@
 {"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543121", "p": 0.5384, "note": "research found nothing new, using blend_p"}
 {"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543122", "p": 0.4353, "note": "research found nothing new, using blend_p"}
 {"ts": "2026-12-02T20:45:46.345131+00:00", "event_id": "1496783", "market_id": "7543123", "p": 0.5514, "note": "research found nothing new, using blend_p"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504145", "p": 0.6, "note": "history low, blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504150", "p": 0.52, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504156", "p": 0.39, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504164", "p": 0.78, "note": "Huang likely present and in news"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504169", "p": 0.75, "note": "TSMC event, blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504176", "p": 0.58, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504180", "p": 0.46, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504185", "p": 0.66, "note": "Nvidia is TSMC top customer"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504186", "p": 0.47, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504187", "p": 0.23, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504388", "p": 0.52, "note": "blend"}
+{"ts": "2026-12-03T04:45:21.144282+00:00", "event_id": "1490275", "market_id": "7504374", "p": 0.4, "note": "wafer is on-topic, slight raise"}
