@@ -48,6 +48,17 @@ Judge the forward test once 30 events have settled, with `python3 -m mention.pap
 - Mixed result: run 30 more events.
 - Parameters stay frozen until then.
 
+Decision 2026-12-12 (51 settled events, 758 markets): **continue**, both conditions hold.
+- Brier: blend 0.1766 vs market 0.1795, delta -0.0029, 95% event CI [-0.0063, +0.0002].
+  By kind: rally -0.0030 [-0.0054, -0.0006] (21 events), other Trump -0.0059 [-0.0187, +0.0058] (8),
+  earnings -0.0018 [-0.0072, +0.0038] (22).
+- Taker ROI +5.5% ($36 on $667), CI [-31.5%, +45.5%]. Maker +18.4% (fills simulated, optimistic).
+- Decided at 51 instead of the planned ~67: new mention events fell from 28 to 5 per week over
+  8 weeks (no tag change, checked via Gamma search), so 67 would take until February.
+- "Continue" means the paper test keeps running with frozen parameters. It is not evidence of a
+  tradeable edge: the taker CI spans zero widely, and only rallies show a Brier gain with a CI below
+  zero. Any real-money twin stays an operator decision in config/protected.json.
+
 Plumbing fixes during the forward test (no parameter changes):
 - 2026-11-08: trades from Data API v2 (v1 retired). 2026-11-15: Gamma events paged at 50 (limit 100 returns 406).
 - 2026-11-17: Fool company slugs matched by ticker across renames ("walt-disney-dis" and "disney-dis"). Before this, renamed companies had fewer comparables and could be skipped; the backtest had the same gap.
