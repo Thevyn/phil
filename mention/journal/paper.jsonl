@@ -1619,3 +1619,9 @@
 {"type": "settle", "ts": "2026-12-25T01:41:44.133214+00:00", "market_id": "7988643", "outcome": 1, "taker_pnl": -7.6084, "maker_filled": 0, "maker_pnl": -0.0}
 {"type": "settle", "ts": "2026-12-25T01:41:45.101196+00:00", "market_id": "7988649", "outcome": 1}
 {"type": "settle", "ts": "2026-12-25T01:41:45.313723+00:00", "market_id": "7988653", "outcome": 1, "maker_filled": 0, "maker_pnl": -0.0}
+{"type": "settle", "ts": "2026-12-25T02:28:50.350877+00:00", "market_id": "7988637", "outcome": 1}
+{"type": "settle", "ts": "2026-12-25T02:28:50.378904+00:00", "market_id": "7988638", "outcome": 0, "maker_filled": 12.1951, "maker_pnl": 2.1951}
+{"type": "settle", "ts": "2026-12-25T02:28:50.766229+00:00", "market_id": "7988640", "outcome": 0, "maker_filled": 0, "maker_pnl": 0.0}
+{"type": "settle", "ts": "2026-12-25T02:28:51.152978+00:00", "market_id": "7988642", "outcome": 0, "maker_filled": 0, "maker_pnl": 0.0}
+{"type": "settle", "ts": "2026-12-25T02:28:51.549907+00:00", "market_id": "7988646", "outcome": 1}
+{"type": "settle", "ts": "2026-12-25T02:28:51.734801+00:00", "market_id": "7988647", "outcome": 0, "taker_pnl": 14.2471, "maker_filled": 0, "maker_pnl": 0.0}
