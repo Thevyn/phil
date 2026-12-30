@@ -1641,3 +1641,4 @@
 {"type": "settle", "ts": "2026-12-30T02:29:17.734773+00:00", "market_id": "8059821", "outcome": 1}
 {"type": "settle", "ts": "2026-12-30T02:29:17.847226+00:00", "market_id": "8059822", "outcome": 1, "taker_pnl": -10.0, "maker_filled": 0, "maker_pnl": -0.0}
 {"type": "settle", "ts": "2026-12-30T03:30:03.847460+00:00", "market_id": "8059817", "outcome": 1}
+{"type": "settle", "ts": "2026-12-30T03:41:48.313654+00:00", "market_id": "8059825", "outcome": 1, "maker_filled": 18.8679, "maker_pnl": -10.0}
